@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Full Stack — CTE-138</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="nav">
+    <a href="index.html">Home</a>
+    <a href="fullstack.html" class="active">Fullstack</a>
+    <a href="html.html">HTML</a>
+    <a href="css.html">CSS</a>
+    <a href="bootstrap.html">Bootstrap</a>
+    <a href="javascript.html">JavaScript</a>
+  </nav>
+
+  <main class="container">
+    <h1>Full Stack Development</h1>
+    <p>Full Stack Development refers to the process of building both the front-end and back-end parts of a web application. The front-end is what users see and interact with, such as web pages designed with HTML, CSS, and JavaScript. The back-end handles the logic, databases, authentication, and server communication, using technologies like Node.js, Python, PHP, or Java. A full stack developer is skilled in both areas, allowing them to create complete applications that are functional, interactive, and user-friendly.
+
+The advantage of full stack development is that it brings together the visual design and technical logic of an application in a seamless way. This makes it easier for developers to understand the entire workflow, from user input on a website to how that data is stored and processed in a database. Full stack development is widely used because it reduces dependency on multiple specialists, speeds up project delivery, and creates well-integrated systems that are easier to maintain and scale.</p>
+
+    <h2>Example</h2>
+    <pre><code>// Backend: Node + Express
+const express = require('express');
+const app = express();
+app.get('/hello', (req,res) => res.send('Hello from server!'));
+app.listen(3000);
+
+// Frontend fetch
+&lt;button onclick="loadData()"&gt;Fetch&lt;/button&gt;
+&lt;p id="output"&gt;&lt;/p&gt;
+&lt;script&gt;
+async function loadData() {
+  let res = await fetch('http://localhost:3000/hello');
+  document.getElementById('output').innerText = await res.text();
+}
+&lt;/script&gt;</code></pre>
+  </main>
+</body>
+</html>
